@@ -1,0 +1,9 @@
+dashscope
+python-dotenv
+douyin-barrage-grab
+pyaudio
+sounddevice
+soundfile
+playsound
+edge-tts
+requests
